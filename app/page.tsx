@@ -48,7 +48,7 @@ export default async function Page() {
     url: URL,
     image: URL + fotoParaCompartir(portada?.imagen).replace(/^\//, ""),
     description: "Clases de canto personalizadas, presenciales en Sants (Barcelona) y online, con Inma Gomes, vocal coach y entrenadora vocal.",
-    founder: { "@type": "Person", name: "Inma Gomes", jobTitle: "Vocal coach y entrenadora vocal" },
+    founder: { "@type": "Person", name: "Inma Gomes", jobTitle: "Profesora de canto y vocal coach" },
     telephone: "+34" + (d.telefono || "").replace(/\D/g, ""),
     email: d.email,
     address: { "@type": "PostalAddress", addressLocality: "Barcelona", addressRegion: "Sants", addressCountry: "ES" },
